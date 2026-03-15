@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.traffic_light{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.light{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: gray;
+}
+
+button{
+    width: 100px;
+    height: 70px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
